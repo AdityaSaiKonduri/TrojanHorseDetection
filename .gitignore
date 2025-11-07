@@ -2,3 +2,5 @@ archive.zip
 main.ipynb
 /models
 /dataset
+*.pkl
+*.pdf
